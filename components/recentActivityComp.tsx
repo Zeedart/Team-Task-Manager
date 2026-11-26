@@ -26,15 +26,15 @@ export default function RecentActivityComp({
 
             <ul className="space-y-4">
                 {recentActivity.slice(-6).reverse().map((activity) => {
-                    const user = users.find(u => u.id === activity.user_id )
+                    const user = users.find(u => u.id === activity.user_id)
 
                     return (
                         <li key={activity.id} className="flex items-start space-x-3">
-                            <div className="flex-shrink-0">
+                            <div className="shrink-0">
                                 <img
-                                    className="h-10 w-10 rounded-full"
+                                    className="h-10 w-10 rounded-full object-cover object-center"
                                     src={user?.avatar_url}
-                                    alt="User"
+                                    alt="User avatar"
                                 />
                             </div>
 

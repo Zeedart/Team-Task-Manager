@@ -208,8 +208,10 @@ function MainLayoutContent({ children }) {
                     render={
                       <img
                         src={currentUser.avatar_url}
-                        className="w-10 h-10 rounded-full cursor-pointer"
-                        alt="profile"
+                        className="h-10 w-10 shrink-0 rounded-full object-cover object-center cursor-pointer"
+                        alt="Profile picture"
+                        width={40}
+                        height={40}
                       />
                     }
                   />
