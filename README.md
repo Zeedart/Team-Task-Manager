@@ -57,6 +57,10 @@ Taskora helps teams organize their work into projects and tasks — with a clean
 2. On first login, a workspace is automatically created with sample projects and tasks
 3. All data is scoped to the user's workspace
 
+Test Account:
+Email: hr@gmail.com
+Password: V9#qT4!mZ8@rK2$xP7wL
+
 ---
 
 ## 👤 Author
